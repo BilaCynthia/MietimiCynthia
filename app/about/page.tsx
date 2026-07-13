@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <div className="container mx-auto px-4 md:px-6 py-20 md:py-32">
+    <div className="container mx-auto py-20 md:py-32">
       <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
         <div className="flex-1 max-w-2xl">
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-8">

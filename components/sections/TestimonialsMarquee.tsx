@@ -26,7 +26,7 @@ const testimonials = [
 export function TestimonialsMarquee() {
   return (
     <section className="py-24 bg-background overflow-hidden">
-      <div className="container mx-auto px-4 md:px-6 mb-16">
+      <div className="container mx-auto mb-16">
         <h2 className="text-3xl md:text-4xl font-heading font-bold text-text-primary mb-4 text-center">
           What partners say
         </h2>
@@ -35,7 +35,7 @@ export function TestimonialsMarquee() {
         </p>
       </div>
 
-      <div className="container mx-auto px-4 md:px-6 pb-8">
+      <div className="container mx-auto pb-8">
         <div className="relative flex overflow-hidden group">
           {/* Track 1 */}
           <div className="flex animate-marquee shrink-0 items-stretch group-hover:[animation-play-state:paused]">

@@ -23,7 +23,7 @@ export default function HomePage() {
   return (
     <div className="flex flex-col w-full overflow-hidden">
       {/* Hero Section */}
-      <section className="container mx-auto px-4 md:px-6 pt-16 pb-16 md:pt-24 md:pb-24">
+      <section className="container mx-auto pt-16 pb-16 md:pt-24 md:pb-24">
         <div className="flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-8">
           <div className="flex-1 max-w-4xl">
             <FadeIn>
@@ -71,7 +71,7 @@ export default function HomePage() {
 
       {/* Featured Work Section */}
       <section className="w-full bg-background-alt py-24 border-y border-border">
-        <div className="container mx-auto px-4 md:px-6">
+        <div className="container mx-auto ">
           <FadeIn>
             <div className="flex justify-between items-end mb-12 border-b border-border pb-6">
               <h2 className="text-3xl md:text-4xl font-heading font-bold text-text-primary">My work</h2>
@@ -99,7 +99,7 @@ export default function HomePage() {
 
       {/* Services Section */}
       <section className="w-full bg-background py-24 md:py-32">
-        <div className="container mx-auto px-4 md:px-6">
+        <div className="container mx-auto ">
           <div className="max-w-3xl">
             <FadeIn>
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-text-primary mb-4 tracking-tight">What I Do</h2>
@@ -118,7 +118,7 @@ export default function HomePage() {
 
       {/* How I Work Section */}
       <section className="w-full bg-background-alt py-24 border-y border-border">
-        <div className="container mx-auto px-4 md:px-6">
+        <div className="container mx-auto ">
           <FadeIn className="max-w-3xl mb-16">
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold mb-6 text-text-primary">
               How I Work
@@ -169,7 +169,7 @@ export default function HomePage() {
       </section>
 
       {/* About & Stats Section (Bento Grid) */}
-      <section className="container mx-auto px-4 md:px-6 py-24 md:py-32">
+      <section className="container mx-auto py-24 md:py-32">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
           
           {/* Card 1: Main Bio */}
@@ -244,7 +244,7 @@ export default function HomePage() {
       <TestimonialsMarquee />
 
       {/* Contact CTA Section */}
-      <section className="container mx-auto px-4 md:px-6 py-12 md:py-24 mb-12">
+      <section className="container mx-auto py-12 md:py-24 mb-12">
         <FadeIn className="bg-accent text-white rounded-[2.5rem] p-8 md:p-16 lg:p-20 relative overflow-hidden shadow-lg">
           {/* Decorative subtle element */}
           <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-white/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3" />

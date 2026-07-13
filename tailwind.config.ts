@@ -16,6 +16,13 @@ const config: Config = {
         "text-secondary": "#6B6B6B",
         border: "#E8E8E6",
       },
+      container: {
+        center: true,
+        padding: {
+          DEFAULT: "1.5rem", // 24px on mobile
+          md: "2rem", // 32px on desktop
+        },
+      },
       fontFamily: {
         sans: ["var(--font-inter)", "sans-serif"],
         heading: ["var(--font-bricolage)", "sans-serif"],

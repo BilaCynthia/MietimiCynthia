@@ -41,7 +41,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
   return (
     <article className="min-h-screen pb-32">
       {/* Header Section */}
-      <header className="container mx-auto px-4 md:px-6 pt-24 pb-12 md:pt-32 border-b border-border">
+      <header className="container mx-auto pt-24 pb-12 md:pt-32 border-b border-border">
         <div className="max-w-5xl mx-auto">
           <Link href="/work" className="inline-flex items-center gap-2 text-sm font-medium text-text-secondary hover:text-accent transition-colors mb-8">
             <ArrowLeft className="w-4 h-4" />
@@ -110,7 +110,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
       </header>
 
       {/* Main Content & Visuals */}
-      <div className="container mx-auto px-4 md:px-6 py-16 md:py-24">
+      <div className="container mx-auto py-16 md:py-24">
         <div className="max-w-4xl mx-auto">
           {/* We interleave visuals if needed, but per the rules, visuals are in an array and the markdown has sections. 
               A common pattern is to render the markdown body, and then the visual gallery, or render visuals at the top. 

@@ -17,7 +17,7 @@ export function CaseStudyCard({ study }: { study: CaseStudy }) {
                 src={thumbnail.src}
                 alt={thumbnail.alt}
                 fill
-                className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                className="object-contain object-top transition-transform duration-500 group-hover:scale-[1.02]"
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               />
             ) : (

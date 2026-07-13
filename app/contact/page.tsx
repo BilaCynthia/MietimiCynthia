@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="container mx-auto px-4 md:px-6 py-20 md:py-32 min-h-[60vh] flex flex-col justify-center">
+    <div className="container mx-auto py-20 md:py-32 min-h-[60vh] flex flex-col justify-center">
       <div className="max-w-2xl">
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
           Let&apos;s talk about your next project.
