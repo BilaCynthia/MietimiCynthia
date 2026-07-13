@@ -31,7 +31,7 @@ export function TestimonialsMarquee() {
           What partners say
         </h2>
         <p className="text-text-secondary text-center max-w-2xl mx-auto">
-          Direct feedback from the founders, developers, and product teams I've worked with.
+          Direct feedback from the founders, developers, and product teams I&apos;ve worked with.
         </p>
       </div>
 
@@ -45,7 +45,7 @@ export function TestimonialsMarquee() {
                 className="w-[320px] md:w-[420px] whitespace-normal bg-background-alt border border-border rounded-2xl p-8 mx-4 flex-shrink-0 flex flex-col justify-between shadow-sm transition-transform hover:-translate-y-1 hover:shadow-md"
               >
                 <p className="text-text-primary text-base md:text-lg mb-8 leading-relaxed">
-                  "{t.quote}"
+                  &quot;{t.quote}&quot;
                 </p>
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-full bg-accent/10 border border-accent/20 flex items-center justify-center text-accent font-heading font-bold text-sm">
@@ -66,7 +66,7 @@ export function TestimonialsMarquee() {
                 className="w-[320px] md:w-[420px] whitespace-normal bg-background-alt border border-border rounded-2xl p-8 mx-4 flex-shrink-0 flex flex-col justify-between shadow-sm transition-transform hover:-translate-y-1 hover:shadow-md"
               >
                 <p className="text-text-primary text-base md:text-lg mb-8 leading-relaxed">
-                  "{t.quote}"
+                  &quot;{t.quote}&quot;
                 </p>
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-full bg-accent/10 border border-accent/20 flex items-center justify-center text-accent font-heading font-bold text-sm">
