@@ -4,7 +4,7 @@ import { CopyEmail } from "@/components/ui/CopyEmail";
 export const Footer = () => {
   return (
     <footer className="w-full border-t border-border bg-background py-8 md:py-12 mt-20">
-      <div className="container mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+      <div className="page-container flex flex-col md:flex-row justify-between items-center gap-6">
         <div className="flex flex-col items-center md:items-start gap-2">
           <span className="font-heading font-bold text-lg">Mietimi Cynthia</span>
           <span className="text-sm text-text-secondary">

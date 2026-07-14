@@ -12,7 +12,7 @@ export default function WorkIndexPage() {
   const studies = getAllCaseStudies();
 
   return (
-    <div className="container mx-auto py-20 md:py-32">
+    <div className="page-container py-20 md:py-32">
       <FadeIn className="max-w-3xl mb-16">
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-text-primary">
           All Case Studies

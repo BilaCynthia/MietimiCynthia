@@ -26,7 +26,8 @@ const testimonials = [
 export function TestimonialsMarquee() {
   return (
     <section className="py-24 bg-background overflow-hidden">
-      <div className="container mx-auto mb-16">
+      {/* Heading — constrained to page-container width */}
+      <div className="page-container mb-16">
         <h2 className="text-3xl md:text-4xl font-heading font-bold text-text-primary mb-4 text-center">
           What partners say
         </h2>
@@ -35,50 +36,49 @@ export function TestimonialsMarquee() {
         </p>
       </div>
 
-      <div className="container mx-auto pb-8">
-        <div className="relative flex overflow-hidden group">
-          {/* Track 1 */}
-          <div className="flex animate-marquee shrink-0 items-stretch group-hover:[animation-play-state:paused]">
-            {testimonials.map((t, i) => (
-              <div 
-                key={i} 
-                className="w-[320px] md:w-[420px] whitespace-normal bg-background-alt border border-border rounded-2xl p-8 mx-4 flex-shrink-0 flex flex-col justify-between shadow-sm transition-transform hover:-translate-y-1 hover:shadow-md"
-              >
-                <p className="text-text-primary text-base md:text-lg mb-8 leading-relaxed">
-                  &quot;{t.quote}&quot;
-                </p>
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-accent/10 border border-accent/20 flex items-center justify-center text-accent font-heading font-bold text-sm">
-                    {t.author.charAt(0)}
-                  </div>
-                  <span className="text-text-secondary text-sm font-medium uppercase tracking-wider">
-                    {t.author}
-                  </span>
+      {/* Marquee — intentionally full-bleed, no container */}
+      <div className="relative flex overflow-hidden group">
+        {/* Track 1 */}
+        <div className="flex animate-marquee shrink-0 items-stretch group-hover:[animation-play-state:paused]">
+          {testimonials.map((t, i) => (
+            <div
+              key={i}
+              className="w-[320px] md:w-[420px] whitespace-normal bg-background-alt border border-border rounded-2xl p-8 mx-4 flex-shrink-0 flex flex-col justify-between shadow-sm transition-transform hover:-translate-y-1 hover:shadow-md"
+            >
+              <p className="text-text-primary text-base md:text-lg mb-8 leading-relaxed">
+                &quot;{t.quote}&quot;
+              </p>
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-full bg-accent/10 border border-accent/20 flex items-center justify-center text-accent font-heading font-bold text-sm">
+                  {t.author.charAt(0)}
                 </div>
+                <span className="text-text-secondary text-sm font-medium uppercase tracking-wider">
+                  {t.author}
+                </span>
               </div>
-            ))}
-          </div>
-          {/* Track 2 (Duplicate for seamless loop) */}
-          <div className="flex animate-marquee shrink-0 items-stretch group-hover:[animation-play-state:paused]" aria-hidden="true">
-            {testimonials.map((t, i) => (
-              <div 
-                key={i + testimonials.length} 
-                className="w-[320px] md:w-[420px] whitespace-normal bg-background-alt border border-border rounded-2xl p-8 mx-4 flex-shrink-0 flex flex-col justify-between shadow-sm transition-transform hover:-translate-y-1 hover:shadow-md"
-              >
-                <p className="text-text-primary text-base md:text-lg mb-8 leading-relaxed">
-                  &quot;{t.quote}&quot;
-                </p>
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-accent/10 border border-accent/20 flex items-center justify-center text-accent font-heading font-bold text-sm">
-                    {t.author.charAt(0)}
-                  </div>
-                  <span className="text-text-secondary text-sm font-medium uppercase tracking-wider">
-                    {t.author}
-                  </span>
+            </div>
+          ))}
+        </div>
+        {/* Track 2 (Duplicate for seamless loop) */}
+        <div className="flex animate-marquee shrink-0 items-stretch group-hover:[animation-play-state:paused]" aria-hidden="true">
+          {testimonials.map((t, i) => (
+            <div
+              key={i + testimonials.length}
+              className="w-[320px] md:w-[420px] whitespace-normal bg-background-alt border border-border rounded-2xl p-8 mx-4 flex-shrink-0 flex flex-col justify-between shadow-sm transition-transform hover:-translate-y-1 hover:shadow-md"
+            >
+              <p className="text-text-primary text-base md:text-lg mb-8 leading-relaxed">
+                &quot;{t.quote}&quot;
+              </p>
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-full bg-accent/10 border border-accent/20 flex items-center justify-center text-accent font-heading font-bold text-sm">
+                  {t.author.charAt(0)}
                 </div>
+                <span className="text-text-secondary text-sm font-medium uppercase tracking-wider">
+                  {t.author}
+                </span>
               </div>
-            ))}
-          </div>
+            </div>
+          ))}
         </div>
       </div>
     </section>

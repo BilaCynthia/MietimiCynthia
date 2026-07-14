@@ -10,7 +10,7 @@ const NAV_LINKS = [
 export const Header = () => {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border bg-background/80 backdrop-blur-md">
-      <div className="container mx-auto h-16 flex items-center justify-between">
+      <div className="page-container h-16 flex items-center justify-between">
         <Link href="/" className="font-heading font-bold text-lg tracking-tight">
           Mietimi Cynthia
         </Link>

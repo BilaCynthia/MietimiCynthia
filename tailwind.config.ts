@@ -18,10 +18,6 @@ const config: Config = {
       },
       container: {
         center: true,
-        padding: {
-          DEFAULT: "1.5rem", // 24px on mobile
-          md: "2rem", // 32px on desktop
-        },
       },
       fontFamily: {
         sans: ["var(--font-inter)", "sans-serif"],
