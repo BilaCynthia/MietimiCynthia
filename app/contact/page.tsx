@@ -35,11 +35,11 @@ export default function ContactPage() {
         
         <h1 className="text-4xl md:text-5xl lg:text-7xl font-heading font-bold mb-8 text-text-primary tracking-tight">
           Have a project or opportunity? <br className="hidden lg:block" />
-          <span className="text-accent text-opacity-90">Let's create something meaningful.</span>
+          <span className="text-accent text-opacity-90">Let&apos;s create something meaningful.</span>
         </h1>
         <p className="text-lg md:text-xl text-text-secondary mb-16 max-w-2xl leading-relaxed">
-          I'm currently open for new design and AI engineering opportunities. 
-          Reach out directly and I'll get back to you as soon as I can.
+          I&apos;m currently open for new design and AI engineering opportunities. 
+          Reach out directly and I&apos;ll get back to you as soon as I can.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 max-w-3xl">

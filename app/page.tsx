@@ -29,7 +29,7 @@ export default function HomePage() {
           <div className="flex-1 max-w-4xl">
             <FadeIn>
               <div className="flex flex-wrap items-center gap-3 mb-6 text-xs md:text-sm font-bold uppercase tracking-widest text-text-secondary">
-                <span>Hi, I'm Mietimi Cynthia</span>
+                <span>Hi, I&apos;m Mietimi Cynthia</span>
                 <span className="w-1.5 h-1.5 rounded-full bg-accent/40" />
                 <span className="text-accent">Product Designer & AI Engineer</span>
               </div>
