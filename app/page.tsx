@@ -29,20 +29,18 @@ export default function HomePage() {
           <div className="flex-1 max-w-4xl">
             <FadeIn>
               <div className="flex flex-wrap items-center gap-3 mb-6 text-xs md:text-sm font-bold uppercase tracking-widest text-text-secondary">
-                <span>Product Designer & AI Builder</span>
+                <span>Hi, I'm Mietimi Cynthia</span>
                 <span className="w-1.5 h-1.5 rounded-full bg-accent/40" />
-                <span>Design Engineer</span>
-                <span className="w-1.5 h-1.5 rounded-full bg-accent/40" />
-                <span className="text-accent">AI-Native Product Designer</span>
+                <span className="text-accent">Product Designer & AI Engineer</span>
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-7xl font-heading font-bold tracking-tight mb-6 text-text-primary">
-                I design and build <br />
-                <span className="text-accent text-opacity-90">digital products.</span>
+                I design digital <br />
+                <span className="text-accent text-opacity-90">products with purpose.</span>
               </h1>
             </FadeIn>
             <FadeIn delay={0.1}>
               <p className="text-lg md:text-xl text-text-secondary max-w-2xl leading-relaxed mb-10">
-                I partner with founders and engineering teams to turn complex problems into clear, functional, and deeply considered interfaces.
+                I partner with founders and engineering teams to turn complex problems into clear, functional, and deeply considered interfaces that drive real business impact.
               </p>
             </FadeIn>
             <FadeIn delay={0.2}>
@@ -50,8 +48,8 @@ export default function HomePage() {
                 <Button href="/work" size="lg">
                   View My Work
                 </Button>
-                <Button href="/contact" variant="ghost" size="lg">
-                  Get in touch
+                <Button href="/resume.pdf" variant="secondary" size="lg" external>
+                  Download Resume
                 </Button>
               </div>
             </FadeIn>
@@ -118,54 +116,78 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* How I Work Section */}
+      {/* Design Process Section */}
       <section className="w-full bg-background-alt py-24 border-y border-border">
         <div className="page-container">
           <FadeIn className="max-w-3xl mb-16">
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold mb-6 text-text-primary">
-              How I Work
+              Design Process
             </h2>
             <p className="text-xl text-text-secondary leading-relaxed">
-              My approach is research-first and consultative. I partner with founders and engineering teams to build products that solve real business problems, not just visual exercises.
+              My approach is systematic and research-driven, ensuring we build products that solve real business problems.
             </p>
           </FadeIn>
 
-          <div className="space-y-16 max-w-4xl mx-auto">
-            <FadeIn delay={0.1}>
-              <h3 className="text-2xl font-bold mb-4 flex items-center gap-4 text-text-primary">
-                <span className="text-accent font-mono text-sm border border-accent/20 bg-accent/10 rounded-full px-3 py-1">01</span>
-                Understand & Align
-              </h3>
-              <div className="prose prose-lg text-text-secondary ml-0 md:ml-12 border-l border-border pl-6">
-                <p>
-                  Every project starts with a conversation. Before any pixels are pushed, I need to understand the core business objective and the exact problem we are trying to solve. Who is the user? What is broken in their current workflow? What metric are we trying to move? I rely heavily on user research, competitor analysis, and direct stakeholder interviews to ensure we are building the right thing.
-                </p>
-              </div>
-            </FadeIn>
+          <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
+            {[
+              { num: '01', title: 'Research', desc: 'Understanding the core business objective and user needs through interviews and competitive analysis.' },
+              { num: '02', title: 'Define', desc: 'Synthesizing findings into clear problem statements, user personas, and actionable requirements.' },
+              { num: '03', title: 'Design', desc: 'Building robust design systems, wireframes, and high-fidelity interfaces prioritizing clarity.' },
+              { num: '04', title: 'Test', desc: 'Validating decisions through interactive prototypes and user feedback loops to ensure usability.' },
+              { num: '05', title: 'Deliver', desc: 'Providing clean handoffs with comprehensive documentation and code-ready components.' },
+            ].map((step, idx) => (
+              <FadeIn key={step.title} delay={0.1 * idx} className="bg-white p-6 rounded-2xl border border-border shadow-sm flex flex-col h-full hover:border-accent/30 transition-colors">
+                <span className="text-accent font-mono text-xs font-bold bg-accent/10 px-2 py-1 rounded w-fit mb-4">{step.num}</span>
+                <h3 className="text-xl font-bold text-text-primary mb-3">{step.title}</h3>
+                <p className="text-text-secondary text-sm leading-relaxed">{step.desc}</p>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
 
-            <FadeIn delay={0.2}>
-              <h3 className="text-2xl font-bold mb-4 flex items-center gap-4 text-text-primary">
-                <span className="text-accent font-mono text-sm border border-accent/20 bg-accent/10 rounded-full px-3 py-1">02</span>
-                Systematic Design
-              </h3>
-              <div className="prose prose-lg text-text-secondary ml-0 md:ml-12 border-l border-border pl-6">
-                <p>
-                  I approach UI as a system, not a collection of screens. I build robust design tokens, component libraries, and interactive prototypes that stress-test flows early. This means making deliberate tradeoffs, prioritizing clarity over cleverness, ensuring accessibility from day one, and mapping out edge cases so AI engineers aren&apos;t left guessing.
-                </p>
-              </div>
-            </FadeIn>
-
-            <FadeIn delay={0.3}>
-              <h3 className="text-2xl font-bold mb-4 flex items-center gap-4 text-text-primary">
-                <span className="text-accent font-mono text-sm border border-accent/20 bg-accent/10 rounded-full px-3 py-1">03</span>
-                Build & Hand-off
-              </h3>
-              <div className="prose prose-lg text-text-secondary ml-0 md:ml-12 border-l border-border pl-6">
-                <p>
-                  Design doesn&apos;t end in Figma. Because I also build, my handoffs are extremely clean. I ensure the implementation matches the design system perfectly. When collaborating with other developers, I provide comprehensive documentation, responsive specifications, and direct support through the build phase to ensure nothing is lost in translation.
-                </p>
-              </div>
-            </FadeIn>
+      {/* Experience Section */}
+      <section className="w-full bg-background py-24 md:py-32">
+        <div className="page-container">
+          <FadeIn className="mb-16 max-w-3xl">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold mb-6 text-text-primary">Professional Experience</h2>
+          </FadeIn>
+          
+          <div className="max-w-4xl space-y-12">
+            {[
+              {
+                role: 'Product Designer & AI Engineer',
+                company: 'Independent / Freelance',
+                duration: '2023 - Present',
+                responsibilities: 'Partnering with founders to design and build end-to-end digital products, SaaS platforms, and AI-driven tools.',
+                achievements: ['Designed and built BookMe, a full-stack booking platform', 'Delivered UI/UX systems for fintech and logistics applications']
+              },
+              {
+                role: 'UI/UX Designer',
+                company: 'Various Agencies',
+                duration: '2021 - 2023',
+                responsibilities: 'Designed web and mobile applications for clients in e-commerce, logistics, and education sectors. Collaborated with engineering teams for seamless handoffs.',
+                achievements: ['Delivered 12+ successful client projects', 'Implemented accessibility standards and comprehensive design systems']
+              }
+            ].map((exp, idx) => (
+              <FadeIn key={idx} delay={0.1 * idx} className="border-l-2 border-border pl-6 md:pl-8 relative hover:border-accent transition-colors group">
+                <div className="absolute w-4 h-4 bg-background border-2 border-border group-hover:border-accent transition-colors rounded-full -left-[9px] top-1" />
+                <div className="flex flex-col md:flex-row md:items-center justify-between mb-2">
+                  <h3 className="text-2xl font-bold text-text-primary">{exp.role}</h3>
+                  <span className="text-text-secondary font-mono text-sm">{exp.duration}</span>
+                </div>
+                <div className="text-accent font-medium mb-4">{exp.company}</div>
+                <p className="text-text-secondary mb-4 leading-relaxed">{exp.responsibilities}</p>
+                <ul className="space-y-2">
+                  {exp.achievements.map((ach, i) => (
+                    <li key={i} className="text-text-secondary text-sm flex items-start gap-2">
+                      <span className="text-accent mt-0.5 opacity-60">✦</span>
+                      {ach}
+                    </li>
+                  ))}
+                </ul>
+              </FadeIn>
+            ))}
           </div>
         </div>
       </section>
@@ -194,7 +216,7 @@ export default function HomePage() {
             {/* Card 2 */}
             <FadeIn delay={0.1} className="bg-white border border-border rounded-[2rem] p-8 shadow-sm flex flex-col justify-center">
               <div className="flex justify-between items-end mb-6">
-                <AnimatedCounter to={2} className="text-5xl md:text-6xl font-heading font-bold text-text-primary tracking-tight" />
+                <AnimatedCounter to={4} suffix="+" className="text-5xl md:text-6xl font-heading font-bold text-text-primary tracking-tight" />
                 <span className="text-text-secondary font-medium mb-2 uppercase tracking-widest text-xs">years</span>
               </div>
               <div className="w-full h-px bg-border/60 mb-6" />
@@ -206,7 +228,7 @@ export default function HomePage() {
             {/* Card 3 */}
             <FadeIn delay={0.2} className="bg-white border border-border rounded-[2rem] p-8 shadow-sm flex flex-col justify-center">
               <div className="flex justify-between items-end mb-6">
-                <AnimatedCounter to={6} className="text-5xl md:text-6xl font-heading font-bold text-text-primary tracking-tight" />
+                <AnimatedCounter to={18} suffix="+" className="text-5xl md:text-6xl font-heading font-bold text-text-primary tracking-tight" />
                 <span className="text-text-secondary font-medium mb-2 uppercase tracking-widest text-xs">projects</span>
               </div>
               <div className="w-full h-px bg-border/60 mb-6" />

@@ -3,6 +3,9 @@ title: "FleetDrive"
 slug: "fleetdrive"
 category: "Logistics / Mobile App"
 role: "Design"
+platform: "Mobile App"
+problem_summary: "Drivers juggle compliance, inspections, and dispatch communication across disparate tools."
+outcome_summary: "A unified shift app covering DVIR, HOS tracking, and load navigation."
 status: "Solo design project, Figma prototype shipped"
 stack: []
 images:

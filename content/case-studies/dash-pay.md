@@ -3,6 +3,9 @@ title: "DashPay"
 slug: "dashpay"
 category: "Fintech / Consumer App + Landing Page"
 role: "Design"
+platform: "Mobile App & Landing Page"
+problem_summary: "Sending money digitally is stressful due to complex UIs, hidden fees, and lack of trust."
+outcome_summary: "A transparent, fast, and simple finance app with a confident marketing presence."
 status: "Design only"
 stack: []
 images:

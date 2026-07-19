@@ -3,6 +3,9 @@ title: "Readly"
 slug: "readly"
 category: "Consumer / Reading App"
 role: "Design"
+platform: "Mobile App"
+problem_summary: "Reading apps lack feedback loops, making it hard to build and sustain a reading habit."
+outcome_summary: "A cozy, gamified reading tracker prioritizing positive reinforcement over pressure."
 status: "Mobile design only"
 stack: []
 images:

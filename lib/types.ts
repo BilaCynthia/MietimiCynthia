@@ -9,6 +9,9 @@ export interface CaseStudy {
   slug: string;
   category: string;
   role: "Design" | "Design + Build" | string;
+  platform?: string;
+  problem_summary?: string;
+  outcome_summary?: string;
   status: string;
   stack: string[];
   live_url?: string;
